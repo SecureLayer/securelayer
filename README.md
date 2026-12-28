@@ -12,19 +12,9 @@
 
 ----
 
-<summary><h2> Featured work </h2></summary>
-
-- **[landing](https://github.com/SecureLayer/landing)**: the source of [securelayer.co](https://securelayer.co): a static Astro site on Cloudflare Workers, checked in CI (build, links, accessibility). AGPL-3.0.
-- **[cli_security_assessment](https://github.com/SecureLayer/cli_security_assessment)**: macOS developer-workstation security check: 24 checks, a weighted grade and a "what to fix" list. One file, standard library only.
-- **[cli_security_checklist](https://github.com/SecureLayer/cli_security_checklist)**: security checklist to help CLI users verify they follow basic security practices to maintain a secure CLI.
-- **[command_line_phishing_game](https://github.com/SecureLayer/command_line_phishing_game)**: Python script to train users to spot (very basic) phishing emails from the command line.
-- **[awesome-french-secops](https://github.com/SecureLayer/awesome-french-secops)** and **[awesome-french-secdevops](https://github.com/SecureLayer/awesome-french-secdevops)**: lists of links to learn the tools used in SecOps and SecDevOps (in French).
-
-----
-
 <summary><h2> Ongoing Focus </h2></summary>
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/SecureLayer/landing/badge)](https://scorecard.dev/viewer/?uri=github.com/SecureLayer/landing)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/SecureLayer/tmp/badge)](https://scorecard.dev/viewer/?uri=github.com/SecureLayer/tmp)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/11681/badge)](https://www.bestpractices.dev/projects/11681)
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/11681/baseline)](https://www.bestpractices.dev/projects/11681)
 
@@ -39,9 +29,7 @@
 
 ----
 
-<details>
   <summary><h2>🛠️ What I use(d) to do my security work </h2></summary>
-  <p>
   <!-- Some badges are from https://github.com/Ileriayo/markdown-badges -->
       <a href="#"><img alt="Bitwarden" src="https://img.shields.io/badge/Bitwarden-175DDC?logo=bitwarden&logoColor=white"></a>
       <a href="#"><img alt="1Password" src="https://img.shields.io/badge/1Password-3B66BC.svg?&logo=1Password&logoColor=white"></a>
@@ -135,11 +123,12 @@
       <a href="#"><img alt="Zed" src="https://img.shields.io/badge/Zed-white?logo=zedindustries&logoColor=084CCF"></a>
       <a href="https://www.getgrist.com"><img alt="Grist" src="https://img.shields.io/badge/Grist-%23FF5722.svg?logo=grist&logoColor=white"></a>
   </p>
-</details>
 
 -------
 [![dependabot](https://img.shields.io/badge/dependabot-active-brightgreen?&style=flat&logo=dependabot)](https://securelayer.co)
+[![dependencies](https://shields.microej.com/librariesio/github/securelayer/securelayer)](https://securelayer.co)
 [![GitHub latest commit](https://badgen.net/github/last-commit/Securelayer/securelayer)](https://github.com/Securelayer/securelayer)
+[![Profile View Counter](https://komarev.com/ghpvc/?username=SecureLayer&abbreviated=true&label=ProfileVisit&color=4fcc27)](https://securelayer.co) 
 [![Website status Badge](https://img.shields.io/website-up-down-4fcc27-f32f47/https/securelayer.co.svg)](https://securelayer.co)
 
 <h1 align="center"><a href="https://carbonneutralwebsite.org/" target="_blank" rel="noreferrer"><img src="https://carbonneutralwebsite.org/api/banner/securelayer.co/1.62mg/light.svg" width="300px"  alt="Carbon impact of this sec page" /></a>
